@@ -9,9 +9,9 @@
 <body>
     <div class="container">
         <h2>BMI Calculator</h2>
-        <input type="number" id="weight" placeholder="Weight (kg)">
-        <input type="number" id="feet" placeholder="Height (feet)">
-        <input type="number" id="inches" placeholder="Height (inches)">
+        <input type="number" min="1" id="weight" placeholder="Weight (kg)">
+        <input type="number" min="1" id="feet" placeholder="Height (feet)">
+        <input type="number" min="0" id="inches" placeholder="Height (inches)">
         <button onclick="calculateBMI()">Calculate</button>
         <div id="result"></div>
       </div>
