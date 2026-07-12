@@ -57,7 +57,9 @@ BMI calculator/
 
 Made with 💙 by **Ankit Kumar**  
 💼 Frontend Developer 
+<br>
 📚 Currently learning Data Analytics
+<br>
 🎓 Roorkee Institute Of Technology (Roorkee)
 
 
